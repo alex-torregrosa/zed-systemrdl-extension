@@ -1,0 +1,10 @@
+name = "SystemRDL"
+grammar = "systemrdl"
+path_suffixes = ["rdl"]
+line_comments = ["// "]
+brackets = [
+    { start = "{", end = "}", close = true, newline = true },
+    { start = "[", end = "]", close = true, newline = false },
+    { start = "\"", end = "\"", close = true, newline = false },
+]
+autoclose_before = ";"
