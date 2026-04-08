@@ -1,4 +1,4 @@
-(comment) @comment @spell
+(comment) @comment
 
 [(component_type) (component_inst_type)] @keyword
 
@@ -15,33 +15,8 @@
 
 (prop_ref (id) @property)
 
-["="
- "+="
- "@"
- "!="
- "<="
- ">="
- "=="
- ">"
- "<"
- "+"
- "-"
- "*"
- "/"
- "^"
- "~^"
- "^~"
- "**"
- "%"
- "&&"
- "||"
- "&"
- "~&"
- "|"
- "!"
- "~"
- "~|"
- "->"
+[(unary_operator)
+ (binary_operator)
 ] @operator
 
 [
@@ -62,7 +37,10 @@
 (onwritetype_literal)
 (addressingtype_literal)
 (precedencetype_literal)
-] @constant
+(boolean_literal)
+] @constant.builtin
+
+(enumerator_literal) @constant
 
 (component_named_def
     id: (_) @type)
